@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-santarem-city-law",
+ "host": "sapl.santarem.pa.leg.br",
+ "city": "Santarém",
+ "uf": "PA",
+ "code": "BR-PA-SANTAREM",
+ "slug": "brazil-santarem-city",
+ "tz": "America/Santarem",
+ "email_domain": "santarem.pa.leg.br",
+ "norma": 132,
+ "ta": 15,
+ "lom_date": "1990-04-05",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Santarém, de 5 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Santarém",
+ "laws": true
+}
